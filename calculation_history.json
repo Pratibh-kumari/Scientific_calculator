@@ -1,0 +1,17 @@
+[
+  {
+    "expression": "9",
+    "result": "9",
+    "timestamp": "2026-04-09 17:06:11"
+  },
+  {
+    "expression": "9*6",
+    "result": "54",
+    "timestamp": "2026-04-09 17:06:15"
+  },
+  {
+    "expression": "cos(30)",
+    "result": "0.8660254037844387",
+    "timestamp": "2026-04-09 17:09:42"
+  }
+]
